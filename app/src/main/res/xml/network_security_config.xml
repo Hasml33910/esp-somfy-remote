@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ESPSomfy-RTS n'expose pas de HTTPS : c'est un serveur HTTP simple sur le
+  réseau local. On autorise donc explicitement le trafic en clair (cleartext),
+  ce qu'Android bloque par défaut depuis Android 9.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
